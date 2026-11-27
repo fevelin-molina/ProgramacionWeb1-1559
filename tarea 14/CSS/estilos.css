@@ -2,21 +2,31 @@ html{
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 body{
+    
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     padding: 0;
     margin: 0;
-    background-image: linear-gradient(to bottom purple, lightblue);
-    color: black;
+    background: linear-gradient(to bottom purple, lightblue);
+    color: palevioletred;
 }
 #encabezado{
-    border: 0.2rem solid black;
+    border: 0.2rem solid blueviolet;
+    background-color: aliceblue;
+    width: 100%;
+    height: 12rem;
+    position: sticky;
+    /*se agrega el margin top a cero para que se quede pegado, con stiky */
+    top: 0;
+    z-index: 5;
+
 }
 .logo{
     border: 0.2rem solid pink;
-    width: 10%;
+    width: 10rem;
     height: 10rem;
     border-radius: 50%;
 }
+
 .logo img{
     width: 100%;
     height: 100%;
@@ -24,31 +34,47 @@ body{
 }
 #encabezado h1{
     text-align: center;
-    text-shadow:  0.2rem 0.2rem 0.5rem rebeccapurple;
+    text-shadow:  0.2rem 0.2rem 0.5rem black;
+    position: absolute;
+    top: 3rem;
+    right: 40%;
 }
 #navegacion ul{
     list-style-type: none;
     padding-left: 0%;
+    position: absolute;
+    top: 0;
+    right: 1%;
+}
+#navegacion ul li{
+    display: inline-block;
 }
 
 #elementos-posicionados{
-    border: 0.2rem solid lightcoral;
+    border: 0.5rem solid lightskyblue;
     padding: 1rem;
     position: relative;
+    /* cuando usamos sticky en encabezado no 
+    es necesario el margin top en elementos posicionados
+    top: 12.2rem;*/
+    height: 60rem;
 }
 .imagen1{
-    border: 0.5rem solid turquoise;
-    width: 30rem;
-    height: 30rem;
+    border: 0.5rem solid palevioletred;
+    width: 20rem;
+    height: 20rem;
     margin: 0.5rem;
+    /* fixed, se mantiene posicionado en la pantalla*/
     position: absolute;
+    /* top: 5rem; */
     /* top: 1rem;
     left: 5rem; */
     /* bottom: 5rem;
     right: 15rem; */
+
     top: 0;
     left: 0;
-    z-index: 3;
+    z-index: 1;
     
 }
 .imagen1 img{
@@ -58,14 +84,14 @@ body{
 }
 
 .imagen2{
-    border: 0.5rem solid lightcoral;
-    width: 30rem;
-    height: 30rem;
+    border: 0.5rem solid lightseagreen;
+    width: 20rem;
+    height: 20rem;
     margin: 0.5rem;
     position: absolute;
-    right: 0;
-    top: 0;
-    z-index: 2;
+    top: 0rem;
+    right: 0rem;
+    z-index: 1;
     
 
 
@@ -75,14 +101,14 @@ body{
     height: 100%;
 }
 .imagen3{
-    border: 0.5rem solid blue;
-    width: 30rem;
-    height: 30rem;
+    border: 0.5rem solid rebeccapurple;
+    width: 20rem;
+    height: 20rem;
     margin: 0.5rem;
     position: absolute;
-    right: 0rem;
+    left: 0rem;
     bottom: 0rem;
-    z-index: 2;
+    z-index: 3;
 
 
 }
@@ -91,13 +117,13 @@ body{
     height: 100%;
 }
 .imagen4{
-    border: 0.5rem solid yellow;
-    width: 30rem;
-    height: 30rem;
+    border: 0.5rem solid orange;
+    width: 20rem;
+    height: 20rem;
     margin: 0.5rem;
     position: absolute;
-    left: 0rem;
-    bottom: 10rem;
+    right: 0rem;
+    bottom: 0rem;
     z-index: 2;
 
 
@@ -105,4 +131,39 @@ body{
 .imagen4 img{
     width: 100%;
     height: 100%;
+}
+/*Las medias Querys se suelen colocar al final*/
+
+/* Consultas de medios  Medias Querys.
+sirve para definir los estilos a elementos HTML, segun el tamaño de la pantalla
+de nuestro dispositivo, gracias a esto se proporciona una herramienta que nos sirve
+para la creación de paginas web responsivas o adaptables. Si se defiden varias consultas
+de medios, se deben de poner en forma descendente segun la medida del dispositivo.
+Moviles(480px) tablets(480px-960px), PC(960px-1200px)
+*/
+
+@media screen and (max-width:1250px) {
+    #encabezado h1{
+    position: absolute;
+    top: 3rem;
+    right: 25%;
+    font-size: 2rem;
+    }
+    
+    
+}
+@media screen and (max-width:750px) {
+    #encabezado h1{
+    position: absolute;
+    top: 3rem;
+    right: 25%;
+    font-size: 1.75rem;
+    }
+    .logo{
+    border: 0.2rem solid pink;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    }
+
 }
