@@ -65,17 +65,6 @@ body{
 
 }
 
-/* #elementos-posicionados{
-    border: 0.5rem solid lightskyblue;
-    padding: 1rem;
-    position: relative;
-    cuando usamos sticky en encabezado no 
-    es necesario el margin top en elementos posicionados
-    top: 12.2rem;
-    height: 60rem;
-} 
-*/
-
 
 .imagen1{
     border: 0.5rem solid palevioletred;
