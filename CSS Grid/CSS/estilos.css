@@ -1,0 +1,237 @@
+html{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to bottom, purple, lightblue);
+    color: palevioletred;
+}
+#encabezado{
+    border: 0.2rem solid blueviolet;
+    background-color: aliceblue;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    justify-items: center;
+    align-items: center;
+
+    
+
+}
+.logo{
+    border: 0.2rem solid pink;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+#encabezado h1{
+    text-align: center;
+    text-shadow:  0.2rem 0.2rem 0.5rem black;
+    
+}
+    
+#navegacion ul{
+    list-style-type: none;
+    padding-left: 0%;
+   
+}
+#navegacion ul li{
+    display: inline-block;
+}
+#contenedor-grid{
+    border: 0.2rem solid goldenrod;
+    padding: 1rem;
+    height: 100rem;
+    /*display: flex vuelve a un contenedor flexible*/
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 50rem 50rem;
+    /* Propiedades de la cuadricula
+    star, end, center, space-around, space between, space-evely*/
+    justify-content: space-between;
+    /* Propiedades de la cuadricula
+    star, end, center, space-around, space between, space-evely*/
+    align-content: end;
+
+    /* Propiedades de los objetos grid (star, end, center, stretch)*/
+    justify-items: stretch;
+    align-items: center;
+
+    
+
+
+}
+
+
+.imagen1{
+    border: 0.5rem solid palevioletred;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+
+    
+}
+.imagen1 img{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.imagen2{
+    border: 0.5rem solid lightseagreen;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    
+    
+
+
+}
+.imagen2 img{
+    width: 100%;
+    height: 100%;
+}
+.imagen3{
+    border: 0.5rem solid rebeccapurple;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    
+}
+.imagen3 img{
+    width: 100%;
+    height: 100%;
+}
+.imagen4{
+    border: 0.5rem solid orange;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    
+
+}
+.imagen4 img{
+    width: 100%;
+    height: 100%;
+}
+
+.contenedor-grid2{
+    border: 0.2rem solid goldenrod;
+    padding: 1rem;
+    height: 100rem;
+    /*display: flex vuelve a un contenedor flexible*/
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 50rem 50rem;
+    /* Propiedades de la cuadricula
+    star, end, center, space-around, space between, space-evely*/
+    justify-content: space-between;
+    /* Propiedades de la cuadricula
+    star, end, center, space-around, space between, space-evely*/
+    align-content: end;
+
+    /* Propiedades de los objetos grid (star, end, center, stretch)*/
+    justify-items: stretch;
+    align-items: center;
+
+
+}
+
+.imagen5{
+    border: 0.5rem solid palevioletred;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    grid-column: 1  / 3;
+
+    
+}
+.imagen5 img{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.imagen6{
+    border: 0.5rem solid lightseagreen;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    grid-column: 1 / 5;
+
+}
+.imagen6 img{
+    width: 100%;
+    height: 100%;
+}
+.imagen7{
+    border: 0.5rem solid rebeccapurple;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    
+}
+.imagen7 img{
+    width: 100%;
+    height: 100%;
+}
+.imagen8{
+    border: 0.5rem solid orange;
+    width: 20rem;
+    height: 20rem;
+    margin: 0.5rem;
+    
+
+}
+.imagen8 img{
+    width: 100%;
+    height: 100%;
+}
+  
+
+/*Las medias Querys se suelen colocar al final*/
+
+/* Consultas de medios  Medias Querys.
+sirve para definir los estilos a elementos HTML, segun el tamaño de la pantalla
+de nuestro dispositivo, gracias a esto se proporciona una herramienta que nos sirve
+para la creación de paginas web responsivas o adaptables. Si se defiden varias consultas
+de medios, se deben de poner en forma descendente segun la medida del dispositivo.
+Moviles(480px) tablets(480px-960px), PC(960px-1200px)
+*/
+
+@media screen and (max-width:1250px) {
+    #encabezado h1{
+    position: absolute;
+    top: 3rem;
+    right: 25%;
+    font-size: 2rem;
+    }
+    
+    
+}
+@media screen and (max-width:750px) {
+    #encabezado h1{
+    position: absolute;
+    top: 3rem;
+    right: 25%;
+    font-size: 1.75rem;
+    }
+    .logo{
+    border: 0.2rem solid pink;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    }
+
+}
